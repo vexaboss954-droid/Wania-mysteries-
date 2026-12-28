@@ -1,0 +1,6 @@
+{
+  "name": "Wania Mysteries",
+  "description": "A dark noir detective platform featuring weekly case drops, interactive evidence analysis, final deduction reports, earned profile badges, and a competitive leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
